@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+nav {
+    background: white;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 500;
+}
+
+.hero {
+      min-height: 80vh;
+      background: linear-gradient(
+        rgba(15, 23, 42, 0.75),
+        rgba(15, 23, 42, 0.75)
+      ),
+      url("./assets/hero-bg.png") center/cover no-repeat;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e6f4ea;
+      color: #166534;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: #4ade80;
+    }
+
+    .hero p {
+      color: #e5e7eb;
+      margin-bottom: 24px;
+    }
+
+    .hero-buttons a {
+      margin: 0 8px;
+    }
+    
+.btn {
+    background: #16a34a;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+.hero {
+  width: 100%;
+  text-align: center;
+}
+
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.subtext {
+    margin-top: 10px;
+    color: #6b7280;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.05);
+}
+.icon {
+  width: 60px;
+  height: 60px;
+  padding: 6px;
+  background-color: red;
+  border-radius: 50%;
+}
+
+.solution {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    align-items: center;
+}
+
+.solution img {
+    width: 100%;
+}
+
+.solution-content {
+    text-align: left;
+}
+
+.solution-content ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.tag{
+    color: #469165;
+}
+.features li {
+    list-style: none;
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.features li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 12px;
+  height: 12px;
+  background-image: url("./assets/CheckCircle.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.check {
+  width: 12px;
+  height: 12px;
+}
+  .cta {
+      background: #f8fafc;
+      padding: 80px 40px;
+      text-align: center;
+      border-radius: 16px;
+      margin: 60px;
+    }
+
+    .cta h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .cta p {
+      color: #64748b;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    .btn-footer{
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #001931;
+      color: #94a3b8;
+      padding: 40px 60px;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      margin-top: 20px;
+    }
+    .social{
+        display:  flex;
+        justify-content: space-between;
+    }
+    .social li{
+      list-style: none;
+    }
+    .social-icon{
+      margin-top: 10px;
+    display: flex;
+    gap: 15px;
+    }
